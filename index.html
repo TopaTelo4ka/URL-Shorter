@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Короткая ссылка и QR-код</title><link rel="stylesheet" href="/style.css">
+<main><strong>URL SHORTER　 /　 ЛОКАЛЬНО</strong>
+<h1>Ссылка и QR-код</h1>
+<form><label for="url">Исходная ссылка</label>
+<input id="url" type="url" required maxlength="4096" placeholder="https://example.org/…" autocomplete="off">
+<button>Сократить ссылку</button></form>
+<p role="status"></p>
+<section hidden><img alt="QR-код короткой ссылки" width="210" height="210">
+<a id="link" target="_blank" rel="noreferrer"></a>
+<button id="copy">Копировать</button>　<a id="save" download="qr.svg">Скачать SVG</a></section>
+<footer>Ссылка работает на этом компьютере, пока запущен сервис. После перехода браузер покажет исходный адрес.</footer></main>
+<script src="/ui.js"></script></html>
